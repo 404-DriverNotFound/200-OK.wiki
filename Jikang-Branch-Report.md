@@ -58,7 +58,25 @@ ex) localhost:80
 
 
 ##**요청사항**
+
 모자른 부분 달아주세요.
 
 
 # 20210429 [Refact: Webserver 클래스, main catch&throw 추가](https://github.com/404-DriverNotFound/200-OK/commit/556c19f4e09909e348f14a75f8f207207fce2716)
+
+## **WHAT?**
+
+ Sujung 님과 Minckim 님의 main 문을 카피하여 그 main 문에 맞춰 지금까지 짠 코드를 수정하였음. 
+
+ 추가된 기능
+ - main 문에 try, catch 문
+ - 전체적인 소켓을 관리하는 Webserver 클래스 만들었음.
+     - 지금까지의 main.cpp 에 있는 로직이 Webserver.cpp 의 start_server 메소드에 있다고 생각하면된다.
+
+## **WHY?**
+
+ Sujung 님과 Minckim 님의 팀과 비슷한 로직을 함께 가려면 이렇게 가장 기초적인 메인문 부터 맞춰야한다고 생각했음.
+
+## **TESTING**
+
+ 똑같이 make 를 하여 컴파일을 하면 되고, -fsanitize=address 옵션은 꺼줘야 제대로 새로고침이 가능하게 된다.
