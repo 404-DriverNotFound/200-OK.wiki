@@ -63,3 +63,4 @@ ex) localhost:80
 모자른 부분 달아주세요.
 
 
+# 20210429 [Refact: Webserver 클래스, main catch&throw 추가](https://github.com/404-DriverNotFound/200-OK/commit/556c19f4e09909e348f14a75f8f207207fce2716)
