@@ -4,9 +4,7 @@ Feat: localhost 100 으로 연결하면, 404 error 를 수신받고 testcase 경
 
 Flaw: Makefile 시 목적파일이 중복으로 생성됨. [issue #13 **fixed by Yunslee 20210422**](https://github.com/404-DriverNotFound/200-OK/issues/13)
 
-# 20210428
-
-# Feat: 새로 고침 및 버퍼 나누어 받기 구현
+# 20210428 [Feat: 새로 고침 및 버퍼 나누어 받기 구현](https://github.com/404-DriverNotFound/200-OK/commit/2d621a6fb87971c07521aa3bbc2d0c4c896369a0)
 
 ## **WHAT?**
 
